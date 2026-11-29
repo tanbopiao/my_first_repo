@@ -1,0 +1,36 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "my_first_repo",
+  "title": "入门示例仓",
+  "motto": "万物起于微",
+  "ontology": "道统第一课：一切宏大都从一行能跑通的代码开始。",
+  "operators": [
+    "daotong.hello.v1"
+  ],
+  "mcp_tools": [
+    "hello"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://gitcode.com/zongyuangen/my_first_repo",
+    "https://atomgit.com/zongyuangen/my_first_repo"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "my_first_repo",
+    "入门示例仓"
+  ]
+}

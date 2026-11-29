@@ -23,3 +23,18 @@ tests/test_core.py
 ```
 python3 mcp_server.py（stdio）
 ```
+
+---
+
+<!-- daotong-oss -->
+## Open Source · 开源信息
+
+**English**: 入门示例仓 (my_first_repo) — part of the ZONGYUAN Daotong operator suite. 道统第一课：一切宏大都从一行能跑通的代码开始。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
+
+- **License / 许可证**: MIT
+- **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
+- **算子 / Operators**: `daotong.hello.v1`
+- **MCP 工具 / Tools**: `hello`
+- **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、my_first_repo、入门示例仓
+- **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
+- **仓库 / Repos**: https://gitcode.com/zongyuangen/my_first_repo · https://atomgit.com/zongyuangen/my_first_repo
